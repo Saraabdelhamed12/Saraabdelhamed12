@@ -1,95 +1,163 @@
-# Hi there, I'm Sara Abd El-Hameed! 👋
+<!-- HEADER -->
+<div align="center">
+
+# Hi, I'm Sara Abd El-Hameed 👋
 
 ### 💻 Computer Science Student | .NET Backend Developer
 
-<p align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=600&lines=Backend+Developer+in+Progress;Building+with+C%23+%26+ASP.NET+Core;Passionate+about+Software+Engineering;Always+Learning+and+Building" alt="Typing SVG" />
+
+<p>
   <a href="https://github.com/Saraabdelhamed12">
-    <img src="https://img.shields.io/badge/GitHub-Saraabdelhamed12-181717?style=flat&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Saraabdelhamed12-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/sarah-abd-el-hameed-9284192a8/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
-I'm a Computer Science student passionate about **Backend Development** and Software Engineering. I enjoy building reliable applications, designing databases, developing RESTful APIs, and solving real-world problems through code.
-
-I'm particularly interested in the **.NET ecosystem**, continuously improving my skills in C#, ASP.NET Core, database design, and backend architecture.
+</div>
 
 ---
 
-### 🚀 Technical Skills
+## 👩‍💻 About Me
 
-**Programming Languages**
+I'm a Computer Science student passionate about **Backend Development, Software Engineering, and Database Design**.
 
-<p>
+I enjoy understanding how applications work behind the scenes, building RESTful APIs, designing databases, and developing efficient backend solutions.
+
+- 🔭 Currently focusing on **ASP.NET Core Web API**.
+- 🌱 Improving my skills in **C#, Entity Framework Core, and SQL Server**.
+- 💡 Interested in **Clean Architecture, OOP, and Design Patterns**.
+- 🚀 Building projects that solve real-world problems.
+- 🎯 Working towards becoming a professional **.NET Backend Developer**.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=cs,java,python,js,html,css" />
 </p>
 
-**Backend Development**
+### Backend Development
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=dotnet,nodejs" />
 </p>
 
-**Databases**
+### Databases
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
 </p>
 
-**Tools & Technologies**
+### Tools & Technologies
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,firebase,angular" />
 </p>
 
 ---
 
-### 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [School Management System](https://github.com/Saraabdelhamed12/School-Management-System) | School administration system with CRUD operations, validation, and database integration. | C#, ASP.NET Core MVC, EF Core, SQL Server |
-| [FindBack](https://github.com/Saraabdelhamed12/Mobile-Computing-project) | Lost & Found Android application with item reporting, ownership claims, and chatbot support. | Kotlin, Android, Room |
-| [Eventify](https://github.com/Saraabdelhamed12/Event-Management-System) | Event management platform for attendees and organizers. | Angular, TypeScript, Firebase |
-| [Multi-Carrier Shipping](https://github.com/Saraabdelhamed12/MultiCarrier-Parcel-Shipping---Returns-platform) | Parcel shipping and returns platform with tracking, notifications, and design patterns. | Java, JavaFX, SQLite |
+<table>
+<tr>
+<td width="50%">
+
+### 🏫 School Management System
+
+A school management application built to organize academic operations and manage system data.
+
+**Tech:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server.
+
+[View Repository →](https://github.com/Saraabdelhamed12/School-Management-System)
+
+</td>
+<td width="50%">
+
+### 📦 Multi-Carrier Shipping Platform
+
+A parcel shipping and returns management system featuring shipment tracking, notifications, and design patterns.
+
+**Tech:** Java, JavaFX, SQLite.
+
+[View Repository →](https://github.com/Saraabdelhamed12/MultiCarrier-Parcel-Shipping---Returns-platform)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔎 FindBack – Lost & Found App
+
+An Android application that helps users report lost and found items, submit ownership claims, and interact with an AI chatbot.
+
+**Tech:** Kotlin, Android, Room Database.
+
+[View Repository →](https://github.com/Saraabdelhamed12/Mobile-Computing-project)
+
+</td>
+<td width="50%">
+
+### 🎫 Eventify – Event Management System
+
+An event management platform supporting attendees and organizers, including authentication and event management.
+
+**Tech:** Angular, TypeScript, Firebase.
+
+[View Repository →](https://github.com/Saraabdelhamed12/Event-Management-System)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Saraabdelhamed12&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saraabdelhamed12&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Top Languages"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Saraabdelhamed12&theme=default&hide_border=true" alt="GitHub Streak"/>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Saraabdelhamed12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saraabdelhamed12&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
-### 🎯 Currently Focusing On
+<br/>
 
-- Building RESTful APIs using ASP.NET Core Web API.
-- Improving C# and Object-Oriented Programming skills.
-- Learning Entity Framework Core and database optimization.
-- Understanding clean architecture and software design principles.
-- Writing clean, maintainable, and efficient code.
+<img width="60%" src="https://streak-stats.demolab.com?user=Saraabdelhamed12&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-### 🤝 Let's Connect!
+## 🎯 Currently Learning
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sarah-abd-el-hameed-9284192a8/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Saraabdelhamed12">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+- ASP.NET Core Web API
+- Entity Framework Core
+- RESTful API Development
+- Database Design & Optimization
+- Clean Architecture
+- Software Design Patterns
 
-<p align="center">
-  <i>Always learning, always building, always improving. 🚀</i>
-</p>
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sarah-abd-el-hameed-9284192a8/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-9B8CFF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Saraabdelhamed12">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💜 "Building today, becoming better tomorrow."
+
+</div>
