@@ -141,6 +141,7 @@ An event management platform supporting attendees and organizers, including auth
 - Database Design & Optimization
 - Clean Architecture
 - Software Design Patterns
+- algorithms
 
 ---
 
